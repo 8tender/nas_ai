@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="标题 描述">
+  <title id="标题">山间日落</title>
+  <desc id="描述">暖金色的落日悬在层叠的紫色山峦之间，晚霞映入安静的湖面，近处松林笼罩在暮色里。</desc>
+  <defs>
+    <linearGradient id="天空" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#343350"/>
+      <stop offset=".31" stop-color="#9b6381"/>
+      <stop offset=".61" stop-color="#e69a92"/>
+      <stop offset="1" stop-color="#f9c598"/>
+    </linearGradient>
+    <radialGradient id="余晖">
+      <stop offset="0" stop-color="#ffe4ad" stop-opacity=".66"/>
+      <stop offset=".43" stop-color="#ffc397" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#ffc397" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="太阳" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1c6"/>
+      <stop offset="1" stop-color="#ffd193"/>
+    </linearGradient>
+    <linearGradient id="云霞" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffc9ae" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#ffd2b5" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffc9ae" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="远山" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9c7796"/>
+      <stop offset="1" stop-color="#be8d9d"/>
+    </linearGradient>
+    <linearGradient id="中山" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#695b7e"/>
+      <stop offset="1" stop-color="#8c6b8c"/>
+    </linearGradient>
+    <linearGradient id="左山" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#353d60"/>
+      <stop offset="1" stop-color="#625576"/>
+    </linearGradient>
+    <linearGradient id="右山" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#424263"/>
+      <stop offset="1" stop-color="#77617f"/>
+    </linearGradient>
+    <linearGradient id="湖水" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d7a1a2"/>
+      <stop offset=".38" stop-color="#9c859c"/>
+      <stop offset="1" stop-color="#414c68"/>
+    </linearGradient>
+    <linearGradient id="金色倒影" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffddb0" stop-opacity=".8"/>
+      <stop offset=".52" stop-color="#edb59c" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#e7a293" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="近岸" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#303a52"/>
+      <stop offset="1" stop-color="#1c2a3c"/>
+    </linearGradient>
+    <clipPath id="湖面边界">
+      <path d="M0 594H1600V1000H0Z"/>
+    </clipPath>
+    <g id="松树">
+      <path d="M-4 0L-3-43-29-39-14-59-37-55-18-82-31-77-13-104-23-100-8-125-16-121 0-155 16-121 8-125 23-100 13-104 31-77 18-82 37-55 14-59 29-39 3-43 4 0Z"/>
+    </g>
+  </defs>
+
+  <path fill="url(#天空)" d="M0 0H1600V1000H0Z"/>
+  <ellipse cx="1055" cy="360" rx="570" ry="410" fill="url(#余晖)"/>
+
+  <g fill="url(#云霞)">
+    <path d="M70 171C295 145 476 158 721 175 468 181 260 189 70 171Z" opacity=".48"/>
+    <path d="M847 142C1085 120 1349 127 1584 149 1320 143 1099 158 847 142Z" opacity=".34"/>
+    <path d="M570 239C752 223 942 232 1182 247 932 251 728 251 570 239Z" opacity=".53"/>
+    <path d="M1082 299C1274 279 1437 289 1600 304V313C1409 306 1254 312 1082 299Z" opacity=".65"/>
+    <path d="M0 353C168 333 345 348 543 357 347 368 158 364 0 370Z" opacity=".43"/>
+  </g>
+
+  <circle cx="1055" cy="361" r="116" fill="url(#太阳)"/>
+  <path d="M861 357C986 352 1128 359 1241 365 1119 368 988 368 861 365Z" fill="#ffe5bc" opacity=".2"/>
+
+  <path d="M0 498 97 469 176 481 290 431 380 453 461 408 554 449 654 395 736 440 823 403 913 457 994 429 1067 461 1140 409 1204 437 1294 387 1380 435 1467 397 1600 446V648H0Z" fill="url(#远山)"/>
+  <path d="M0 524 99 471 198 492 321 409 405 468 510 443 626 506 723 474 828 519 920 491 1010 526 1109 476 1224 504 1337 445 1440 489 1525 461 1600 488V658H0Z" fill="url(#中山)"/>
+  <path d="M0 383 103 412 186 379 270 322 354 397 438 425 530 481 605 498 682 536 767 559 851 583 935 604H0Z" fill="url(#左山)"/>
+  <path d="M270 322 354 397 438 425 530 481 448 453 403 431 367 432 330 402 312 365Z" fill="#a38299" opacity=".23"/>
+  <path d="M0 478 91 493 175 460 262 488 345 479 454 534 567 550 665 585 763 606H0Z" fill="#454765" opacity=".72"/>
+  <path d="M1600 373 1516 391 1439 363 1361 404 1292 452 1219 470 1149 516 1074 543 1012 575 926 603H1600Z" fill="url(#右山)"/>
+  <path d="M1439 363 1386 419 1341 436 1292 474 1243 485 1197 521 1149 535 1219 470 1292 452 1361 404Z" fill="#b08c9f" opacity=".18"/>
+  <path d="M1600 490 1497 469 1398 516 1320 526 1235 567 1144 582 1066 611H1600Z" fill="#43455f" opacity=".72"/>
+
+  <path d="M0 594H1600V1000H0Z" fill="url(#湖水)"/>
+  <g clip-path="url(#湖面边界)">
+    <path d="M0 594 710 594 626 615 564 647 488 673 388 688 291 728 183 747 70 791 0 805Z" fill="#67607e" opacity=".53"/>
+    <path d="M1600 594H1119L1181 620 1261 641 1301 678 1406 704 1452 747 1600 781Z" fill="#68617d" opacity=".49"/>
+    <path d="M992 594H1100L1091 626 1124 655 1104 685 1154 722 1138 748 1195 795 1173 829 1256 893 1274 1000H763L846 927 819 896 901 834 880 803 940 760 921 732 967 688 949 664 981 626Z" fill="url(#金色倒影)"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M991 611H1100M1008 621H1081M968 638H1123M1001 650H1093M953 668H1110" stroke="#ffe1b4" stroke-width="3" opacity=".62"/>
+      <path d="M972 686H1135M937 706H1091M1007 725H1154M931 750H1096M990 777H1175" stroke="#f9c7a6" stroke-width="4" opacity=".5"/>
+      <path d="M893 806H1077M1022 835H1201M863 868H1036M972 906H1174M817 947H1058" stroke="#ebac97" stroke-width="5" opacity=".29"/>
+      <path d="M598 625H785M1231 626H1358M393 651H549M718 658H875M1166 653H1289M191 687H369M565 696H767M1292 703H1469" stroke="#e1b2b4" stroke-width="2" opacity=".32"/>
+      <path d="M419 733H632M694 755H833M1230 768H1393M227 794H459M506 830H709M1282 857H1483M358 885H574M590 929H742" stroke="#b4a0b2" stroke-width="3" opacity=".25"/>
+      <path d="M767 602H1195" stroke="#f4c5b0" stroke-width="2" opacity=".6"/>
+    </g>
+  </g>
+
+  <path d="M0 588C117 577 174 606 269 612 368 619 457 635 531 655 436 660 352 664 285 679 195 693 127 718 0 735Z" fill="#3d435d"/>
+  <path d="M0 607C114 607 186 624 274 631 369 639 411 646 456 651 331 645 208 635 118 643 71 648 26 660 0 669Z" fill="#596078" opacity=".48"/>
+  <g fill="#3d435d">
+    <use href="#松树" transform="translate(47 604) scale(.45)"/>
+    <use href="#松树" transform="translate(94 607) scale(.69)"/>
+    <use href="#松树" transform="translate(142 615) scale(.5)"/>
+    <use href="#松树" transform="translate(186 620) scale(.59)"/>
+    <use href="#松树" transform="translate(237 629) scale(.37)"/>
+    <use href="#松树" transform="translate(284 634) scale(.44)"/>
+    <use href="#松树" transform="translate(333 640) scale(.25)"/>
+    <use href="#松树" transform="translate(374 647) scale(.2)"/>
+  </g>
+
+  <path d="M1600 631C1482 620 1434 649 1368 664 1318 676 1273 680 1226 686 1326 697 1411 707 1477 730 1534 747 1575 756 1600 754Z" fill="#3b425b"/>
+  <g fill="#3b425b">
+    <use href="#松树" transform="translate(1541 640) scale(.63)"/>
+    <use href="#松树" transform="translate(1488 649) scale(.39)"/>
+    <use href="#松树" transform="translate(1446 658) scale(.49)"/>
+    <use href="#松树" transform="translate(1398 670) scale(.32)"/>
+    <use href="#松树" transform="translate(1355 678) scale(.23)"/>
+  </g>
+
+  <g fill="none" stroke="#51485f" stroke-linecap="round">
+    <path d="M553 269Q563 259 575 271 584 260 595 267" stroke-width="3"/>
+    <path d="M617 293Q624 286 633 294 640 287 647 291" stroke-width="2.5"/>
+    <path d="M491 298Q498 292 505 300 512 294 519 298" stroke-width="2"/>
+  </g>
+
+  <path d="M0 848C103 829 184 851 254 871 339 897 408 909 477 913 405 937 345 955 302 1000H0Z" fill="url(#近岸)"/>
+  <path d="M1600 825C1518 815 1461 839 1404 855 1324 879 1266 895 1203 913 1143 930 1085 961 1057 1000H1600Z" fill="url(#近岸)"/>
+  <path d="M0 934C169 907 286 950 379 972 463 989 537 990 607 1000H0Z" fill="#1c2a3c"/>
+  <g fill="#1e2c3e">
+    <use href="#松树" transform="translate(80 894) scale(1.87)"/>
+    <use href="#松树" transform="translate(181 919) scale(1.34)"/>
+    <use href="#松树" transform="translate(252 938) scale(.9)"/>
+    <use href="#松树" transform="translate(27 900) scale(1.24)"/>
+    <use href="#松树" transform="translate(1515 891) scale(1.91)"/>
+    <use href="#松树" transform="translate(1419 917) scale(1.34)"/>
+    <use href="#松树" transform="translate(1345 940) scale(.93)"/>
+    <use href="#松树" transform="translate(1593 898) scale(1.47)"/>
+  </g>
+  <g fill="#182638">
+    <path d="M327 965 348 953 376 957 393 972 372 978 339 975Z"/>
+    <path d="M1198 970 1222 949 1256 946 1287 966 1280 979 1215 981Z"/>
+    <path d="M1320 970 1342 958 1364 967 1375 984H1315Z"/>
+  </g>
+</svg>
