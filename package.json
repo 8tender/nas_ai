@@ -1,0 +1,19 @@
+{
+  "name": "cline-image-generation-tool",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tools/image-generation/*.test.mjs",
+    "image:install": "node tools/image-generation/install.mjs",
+    "image:status": "node tools/image-generation/server.mjs --status",
+    "image:mcp": "node tools/image-generation/server.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "proper-lockfile": "4.1.2"
+  }
+}
